@@ -1,6 +1,4 @@
-# ****Divisão das fórmulas****
-
-***
+# **Divisão das fórmulas**
 
 ## Dandara
 3. Bônus do Tesouro Nacional – BTN ................................................................. 4
@@ -12,6 +10,7 @@
 6.2 Notas do Tesouro Nacional Série A 3 – NTN-A 3 ....................................... 16
 
 6.3 Notas do Tesouro Nacional Série A 6 – NTN-A 6 ....................................... 18
+
 
 ## Edson
 
